@@ -11,15 +11,7 @@
 
 ## 👋 About Me
 
-I'm an aspiring cyber security professional and a graduate of the **NC State University Cybersecurity
-Bootcamp**, offered through NC State Continuing and Lifelong Education in partnership
-with ThriveDX. This 32-week, immersive program gave me a deep, hands-on foundation in
-cybersecurity, networking, cloud security, and threat response.
-
-My background in cybersecurity gives me a security-first perspective when designing and
-deploying cloud systems — I don't just build for functionality, I build for resilience.
-Every infrastructure decision I make is informed by an understanding of how attackers
-think and how defenders respond.
+I'm an aspiring cyber security professional and a graduate of the NC State University Cybersecurity Bootcamp, offered through NC State Continuing and Lifelong Education in partnership with ThriveDX. This 36-week, immersive program gave me a hands-on foundation in cybersecurity, networking, cloud security, and threat response. I'm transitioning from professional photography into cybersecurity, and I'm currently building on that foundation with a home lab, structured practice platforms, and the projects documented in this profile.
 
 - 📍 Location: Durham, North Carolina
 - 💼 Open to: Cloud Engineer, Cloud Security Engineer, security analyst roles
@@ -33,7 +25,7 @@ think and how defenders respond.
 
 ### NC State University — Cybersecurity Bootcamp
 **Certificate of Completion | NC State Continuing and Lifelong Education**
-*Delivered in partnership with ThriveDX | 32 Weeks | Online*
+*Delivered in partnership with ThriveDX | 36 Weeks | Online*
 
 A rigorous, university-backed bootcamp with a curriculum vetted by NC State professors
 and taught by seasoned cybersecurity professionals. The program combined 60% live
